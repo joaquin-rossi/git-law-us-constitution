@@ -22,7 +22,7 @@ The Congress may waive the provisions of this article for any fiscal year in whi
 
 ## Section 6
 
-The Congress shall enforce and implement this article by appropriate legislation, which may rely on estimates of outlays and receipts.
+The Congress shall enforce and implement this article by appropriate legislation, which may rely on estimates of outlays and receipts. The judicial power of the United States shall not extend to any case or controversy arising under this Article except as may be specifically authorized by legislation adopted pursuant to this section.
 
 ## Section 7
 
